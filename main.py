@@ -1,6 +1,6 @@
 import os
 
-LINE = "Glacial. My video call froze mid-nod, twice."
+LINE = "Tectonic. Continents drift faster than this download bar."
 
 
 def main() -> None:
